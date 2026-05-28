@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Claude Code 本地设置（仅本地）
+.claude/settings.local.json
