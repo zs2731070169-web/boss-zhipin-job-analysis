@@ -1,12 +1,12 @@
 ---
 name: boss-zhipin-job-analysis
 description: |
-  分析Boss直聘岗位信息，结合用户简历进行深度匹配分析，生成个性化求职建议。
-  Use when user pastes a Boss直聘 job URL or job listing text, asks to "分析这个岗位"、
+  分析 Boss 直聘岗位信息，结合用户简历进行深度匹配分析，生成个性化求职建议。
+  适用场景：用户粘贴 Boss 直聘岗位链接或岗位描述文本，或说出"分析这个岗位"、
   "看看这个职位怎么样"、"Boss直聘岗位分析"、"对比这几个职位"、"帮我看看这个工作值不值得投"、
-  "这个职位适不适合我"、"boss上看到这个职位"、"帮我看看这个工作"。
-  Do NOT use for general job search (use job board search APIs instead) or
-  salary negotiation advice (use career-coaching instead).
+  "这个职位适不适合我"、"boss上看到这个职位"、"帮我看看这个工作"等类似表达时触发。
+  不适用场景：通用岗位搜索（应使用招聘平台搜索 API）、
+  独立的薪资谈判咨询（应使用职业辅导类 Skill）。
 ---
 
 # Boss直聘岗位深度分析
